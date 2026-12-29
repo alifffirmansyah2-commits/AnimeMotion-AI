@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: animemotion-mcp
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /
